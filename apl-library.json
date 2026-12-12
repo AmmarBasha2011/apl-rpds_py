@@ -1,0 +1,20 @@
+{
+  "name": "rpds_py",
+  "package": "rpds-py",
+  "version": "1.0.0",
+  "title": "مكتبة rpds للغة APL",
+  "description": "مكتبة rpds للغة APL. كلمات عربية للغة APL تلف حزمة rpds.",
+  "entry": "rpds_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rpds-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rpds_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rpds_py"
+}
